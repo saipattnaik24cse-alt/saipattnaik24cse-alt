@@ -1,7 +1,7 @@
 # 💫 About Me:
 Building LLM-powered AI agent systems for content automation and finance intelligence<br><br>
 🤖 Passionate about AI agents, LLM applications, RAG systems, and automation pipelines<br><br>
-🎯 Targeting LLM Engineer roles | 🇦🇺 Future: Australia
+🎯 Targeting LLM Engineer roles 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-pattnaik-819767336) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saipattnaik13@gmail.com)
