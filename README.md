@@ -49,7 +49,7 @@ Building LLM-powered AI agent systems for content automation and finance intelli
 # 🎯 2026 Goals:
 - 🔨 Build 5 production LLM projects
 - 📚 Master PyTorch + Hugging Face fine-tuning
-- 🌏 Land remote role with Australian AI company
+- 🌏 Land remote role with  AI company
 - 🚀 Launch AI automation SaaS product
 
 ---
